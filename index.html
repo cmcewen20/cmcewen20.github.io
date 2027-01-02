@@ -8,110 +8,29 @@
 <meta property="og:title" content="Charles McEwen, mechanical engineering portfolio">
 <meta property="og:description" content="Third-year mechanical engineering student at Queen's University, looking for a summer 2027 internship.">
 <meta property="og:image" content="https://cmcewen20.github.io/images/cover.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#16223f">
 <link rel="canonical" href="https://cmcewen20.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{--navy:#16223f;--blue:#2f5490;--mist:#edf1f6;--ink:#16223f;--soft:#4d5a73;--pad:clamp(20px,5vw,80px)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 18px/1.55 Archivo,system-ui,sans-serif;color:var(--ink);background:#fff}
-img,video,canvas,svg{display:block;max-width:100%}
-img{height:auto}
-a{color:inherit;text-underline-offset:.2em}
-ul{list-style:none}
-:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-h1,h2{font-weight:700;font-stretch:94%;line-height:1.05;letter-spacing:-.015em}
-h2{font-size:clamp(30px,3vw,40px)}
-h3{font-size:21px;font-weight:700;line-height:1.3}
-section,footer{padding:clamp(52px,6vw,88px) max(var(--pad),calc(50vw - 560px))}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:20px clamp(32px,5vw,72px);align-items:start}
-.row p{max-width:64ch}.row p+p{margin-top:16px}
-main>.row+.row{padding-top:0}
-.lead{font-size:clamp(20px,1.9vw,25px);line-height:1.42;max-width:34em}
-.who{margin-top:8px!important;color:var(--soft);font-size:16px}
-
-.skip{position:absolute;left:-999px;z-index:2;background:#fff;color:var(--ink);padding:10px 16px}.skip:focus{left:12px;top:12px}
-
-/* top */
-.open{min-height:min(100svh,56vw,900px);display:grid;grid-template:auto 1fr/minmax(0,1fr) minmax(0,1fr)}
-.open nav{grid-column:1/-1}
-.open>img{align-self:center;justify-self:center;width:auto;max-width:100%;height:min(calc(100svh - 110px),48vw,780px);margin-bottom:24px}
-nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:600;padding:24px var(--pad)}
-nav a{text-decoration:none;padding:6px 0}nav a:hover{text-decoration:underline}.out{margin-left:auto}
-.icon{display:grid;place-items:center;width:44px;height:44px;margin-block:-4px}.icon+.icon{margin-left:-20px;margin-right:-8px}.icon svg{height:26px;width:auto}.icon:hover{opacity:.75}
-.hi{align-self:center;padding:0 0 90px var(--pad)}
-h1{font-size:clamp(46px,7vw,112px);line-height:.98}
-.hi .lead{text-wrap:balance;margin-top:22px;max-width:22em}
-.top{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:clamp(32px,6vw,96px);align-items:center;max-width:1280px;margin:auto}
-.top img{width:100%;}
-.top .lead+.lead{margin-top:16px}
-
-/* cart-pole */
-#cart-pole{background:var(--mist)}
-
-.clip{position:relative}
-.clip{margin-top:clamp(40px,5vw,64px)}
-.clip video{width:100%;aspect-ratio:1236/364;object-fit:cover}
-.clip button{position:absolute;right:16px;bottom:16px}
-button{font:600 16px/1 Archivo,system-ui,sans-serif;color:#fff;background:var(--ink);border:0;border-radius:4px;padding:14px 18px;cursor:pointer;touch-action:manipulation}
-button:hover{background:#000}
-.cap{margin-top:20px}
-
-/* game */
-#play{margin-top:clamp(40px,5vw,64px);background:var(--navy);color:#fff;padding:clamp(28px,4.5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px clamp(32px,5vw,80px);align-items:center}
-#play h3{font-size:clamp(26px,2.4vw,32px);line-height:1.15}
-#play p{margin-top:14px;max-width:30em}
-#rig{width:100%;aspect-ratio:2/1;touch-action:none;user-select:none;-webkit-user-select:none}
-.keys{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.keys button{background:#fff;color:var(--navy)}.keys button:hover{background:var(--mist)}
-.keys .hold{min-width:92px;min-height:56px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
-.keys .plain{background:none;color:#fff;text-decoration:underline;text-underline-offset:.25em;padding-left:4px}.keys .plain:hover{background:none}
-#say{font-weight:700;font-size:20px;min-height:3.1em}
-
-/* cad */
-#chain-guard img{width:min(100%,360px);margin-top:32px}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin:32px 0;align-items:end}
-.pair img{max-height:520px;width:auto}
-.big{margin:32px 0}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 28px;margin-top:32px;align-items:end}
-.big img,.three img{width:100%}figcaption{margin-top:12px;font-size:16px}
-#about{max-width:1120px;margin:0 auto;border-top:1px solid #c6cfdc;padding:clamp(48px,5vw,72px) 0 clamp(56px,7vw,96px);width:calc(100% - 2*var(--pad));display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,5vw,72px)}
-#about h3{margin-bottom:16px}
-#about li{padding:5px 0}#about li span{display:block;color:var(--soft);font-size:16px}#about p+p{margin-top:14px}
-footer{background:var(--navy);color:#fff}
-footer p{margin-top:14px}
-.links{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:22px;font-weight:600}
-.links a{overflow-wrap:anywhere}
-
-@media(max-width:820px){
- .three{grid-template-columns:minmax(0,1fr)}.three img{max-width:340px}
- body{font-size:17px}
- .top{grid-template-columns:minmax(0,1fr)}
- .top img{width:150px;order:-1}
- .open{display:flex;flex-direction:column;min-height:0}.open>img{height:auto;width:min(78%,340px);margin:28px auto 8px}
- nav{gap:4px 12px;font-size:15px;padding:20px 14px}nav .icon{width:36px}nav .icon+.icon{margin-left:-8px;margin-right:0}nav .icon+.icon{margin-left:-14px}
- h1{font-size:clamp(46px,14vw,92px)}.hi{align-self:stretch;padding:20px 20px 0}
- .row,#play,#about{grid-template-columns:minmax(0,1fr)}
- #spin video{aspect-ratio:16/9;object-position:52% 50%}
- #crane video{object-position:50% 50%;aspect-ratio:1236/364}
- #play canvas{order:-1}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="open">
 <!-- LinkedIn and GitHub icons: Font Awesome Free 6.7.2, CC BY 4.0, fontawesome.com -->
-<nav aria-label="Main"><a href="#cart-pole">Projects</a><a href="portfolio.html">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a><a class="icon out" href="https://www.linkedin.com/in/charles-mcewen-a928a5217/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a><a class="icon" href="https://github.com/cmcewen20" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 496 512" aria-hidden="true"><path fill="currentColor" d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a></nav>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="portfolio.html">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a><a class="icon out" href="https://www.linkedin.com/in/charles-mcewen-a928a5217/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a><a class="icon" href="https://github.com/cmcewen20" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 496 512" aria-hidden="true"><path fill="currentColor" d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a></nav>
 <div class="hi"><h1>Charles McEwen</h1>
 <p class="lead">Third-year mechanical engineering student at Queen's University</p></div>
-<img src="images/camera.png" width="804" height="1074" alt="CAD model of my team's tracking camera on its three-legged stand">
+<img src="images/line-camera.png" width="760" height="828" alt="Line drawing of the three printed parts of my team's tracking camera">
 </header>
 
 <main id="main">
+<section id="projects"><h2>Projects</h2>
+<a class="tile" href="cart-pole.html"><div><img class="photo" src="images/rig.jpg" alt=""></div><span>Cart-pole</span></a>
+<a class="tile" href="lid.html"><div><img src="images/lid-v4.png" alt=""></div><span>Accumulator lid</span></a>
+<a class="tile" href="tracking-camera.html"><div><img src="images/camera-exploded.png" alt=""></div><span>Tracking camera</span></a>
+<a class="tile" href="chain-guard.html"><div><img src="images/chain-guard.png" alt=""></div><span>Chain guard</span></a>
+</section>
 <section><div class="top">
 <div>
 <p class="lead">I'm on the powertrain team for Queen's Formula SAE and the propulsion team for the Queen's Rocket Engineering Team.</p>
@@ -119,71 +38,6 @@ footer p{margin-top:14px}
 <img src="images/charles.jpg" width="1000" height="1250" alt="Charles McEwen in a workshop, wearing a red Queen's Racing polo">
 </div></section>
 
-<section id="cart-pole">
-<div class="row">
-<div><h2>Cart-pole</h2><p class="who">Third-year term project, team of four</p></div>
-<div><p>Our rig was a motorized cart on a rail with a pendulum hanging from it. The project was to measure how the pendulum swings, model it, and then control it by moving only the cart.</p>
-<p>I did the modelling with a teammate, and later co-led the tests on what slows the swing down. The cart runs on a NEMA 17 stepper and a belt, and an encoder reads the pendulum's angle to 0.15°.</p>
-<p>With feedback control on, we could bring a swing down below 10% in 0.21 seconds. On its own that takes about 10 seconds. Our model stayed within 0.5° of the real rig.</p></div>
-</div>
-
-<figure class="clip" id="spin">
-<video src="images/spin.mp4" poster="images/spin.jpg" muted loop playsinline preload="metadata" aria-label="The cart moves back and forth until the blue pendulum swings all the way over"></video>
-<button type="button">Play</button>
-</figure>
-<div class="row cap"><h3>Spin challenge</h3><p>For this one we had four seconds to get as many full spins as we could. We got two, with the first at about 3.3 seconds.</p></div>
-
-<div id="play">
-<div>
-<h3>Try the spin challenge</h3>
-<p>Hold left or right to move the cart. It takes a few pushes to build up enough swing.</p>
-<div class="keys"><button type="button" class="hold" data-d="-1">Left</button><button type="button" class="hold" data-d="1">Right</button></div>
-<div class="keys" style="margin-top:8px"><button type="button" class="plain" id="auto">Show me how</button><button type="button" class="plain" id="reset">Start over</button></div>
-<p id="say" role="status">We took about 3.3 seconds.</p>
-<p style="font-size:16px">This simulation uses the speed limit and friction from our rig. You can use the arrow keys too.</p>
-</div>
-<canvas id="rig" tabindex="0" role="img" aria-label="Simulated cart and pendulum. Use the left and right arrow keys to move the cart."></canvas>
-</div>
-
-<figure class="clip" id="crane">
-<video src="images/crane.mp4" poster="images/crane.jpg" muted loop playsinline preload="metadata" aria-label="The cart moves along the rail and stops with the pendulum hanging still"></video>
-<button type="button">Play</button>
-</figure>
-<div class="row cap"><h3>Crane challenge</h3><p>Here we had to move the cart and stop without leaving the pendulum swinging, like a crane moving a load. We moved it 146 mm in 1.35 seconds and had about half a degree of swing left.</p></div>
-</section>
-
-<section id="chain-guard" class="row">
-<div><h2>Chain guard</h2><p class="who">Queen's Formula SAE, powertrain</p></div>
-<div><p>I designed a guard that goes around the chain on our Formula car, to protect people nearby if the chain breaks. I modelled it in SolidWorks to fit around the drivetrain and meet the team's safety requirements.</p>
-<img src="images/chain-guard.png" width="990" height="930" loading="lazy" alt="CAD model of a thin metal guard that wraps around the chain path"></div>
-</section>
-
-<section id="lid" class="row">
-<div><h2>Accumulator lid</h2><p class="who">Queen's Formula SAE, powertrain</p></div>
-<div><p>The accumulator is the car's battery pack. I've been working on its lid with teammates. The raised box covers the battery electronics, and the high-voltage connectors mount on its front wall.</p>
-<figure class="big"><img src="images/lid-v4.png" width="1400" height="824" loading="lazy" alt="CAD model of the lid: a flat steel plate with a raised box, and two high-voltage connectors on the front of the box"><figcaption>Version four, the current design</figcaption></figure>
-<p>Version two was several pieces bolted together. In version three I joined them into one part, but that would be hard to make. Version four is two pieces of sheet steel, a flat plate and a folded box, so both can be cut flat and bent into shape. The panel on the back opens with two latches, so you can reach the electronics without taking the whole lid off.</p>
-<div class="three">
-<figure><img src="images/lid-v2.png" width="1000" height="725" loading="lazy" alt="Version two of the lid, made of separate bolted pieces"><figcaption>Version two</figcaption></figure>
-<figure><img src="images/lid-v3.png" width="1000" height="683" loading="lazy" alt="Version three of the lid, a plate and box made as one part"><figcaption>Version three</figcaption></figure>
-<figure><img src="images/lid-v4-back.png" width="1000" height="538" loading="lazy" alt="Back of version four, showing the access panel and its two latches"><figcaption>Version four, back panel</figcaption></figure>
-</div></div>
-</section>
-
-<section class="row">
-<div><h2>Oxidizer tank</h2><p class="who">Queen's Rocket Engineering Team, propulsion</p></div>
-<div><p>Our rocket engine needs a steady flow of nitrous oxide. Adding pressurized gas on top of it in the tank, called supercharging, helps push it through. I researched and picked the O-rings that seal the system.</p></div>
-</section>
-
-<section id="camera" class="row">
-<div><h2>Tracking camera</h2><p class="who">Team of five</p></div>
-<div><p>I'm working with another mechanical student and three electrical students on a camera that finds an object and follows it. This is the fourth version of the design.</p>
-<div class="pair">
-<figure><img src="images/camera.png" width="804" height="1074" loading="lazy" alt="CAD model of the tracking camera on a three-legged stand"><figcaption>Version four</figcaption></figure>
-<figure><img src="images/camera-exploded.png" width="900" height="980" loading="lazy" alt="The three 3D printed parts pulled apart: the camera housing, the turning plate, and the base with its large gear"><figcaption>The three printed parts, pulled apart</figcaption></figure>
-</div>
-<p>One motor turns the whole top plate through a pair of gears, at a ratio of 6 to 1. A second motor tilts the camera. The wires run through a slip ring in the middle, so it can keep spinning in one direction without twisting them.</p></div>
-</section>
 </main>
 
 <div id="about">
@@ -198,77 +52,5 @@ footer p{margin-top:14px}
 <div class="links"><a href="mailto:charliemcewen20@gmail.com">charliemcewen20@gmail.com</a><a href="https://www.linkedin.com/in/charles-mcewen-a928a5217/">LinkedIn</a><a href="https://github.com/cmcewen20">GitHub</a></div>
 </footer>
 
-<script>
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-
-// Clips play while on screen, unless paused or the visitor prefers less motion
-document.querySelectorAll('.clip').forEach(c=>{
-  const v=c.querySelector('video'),b=c.querySelector('button');let off=calm;
-  const label=()=>b.textContent=v.paused?'Play':'Pause';
-  v.addEventListener('play',label);v.addEventListener('pause',label);
-  b.addEventListener('click',()=>{off=!v.paused;off?v.pause():v.play()});
-  new IntersectionObserver(e=>{e[0].isIntersecting?off||v.play().catch(()=>{}):v.pause()},{threshold:.4}).observe(v);
-});
-
-// Spin challenge. Pendulum values are the ones measured on the rig.
-{
-const cv=document.getElementById('rig'),g2=cv.getContext('2d'),say=document.getElementById('say');
-const G=9.81,L=.1087,WN=9.501,Z=.0029,FC=.288,VMAX=.15,AMAX=2.5,TRACK=.14,TAU=2*Math.PI;
-let th,w,x,v,t,spins,on,auto,dir=0,last=0,run=false,W=0,H=0,visible=false;
-const turn=a=>Math.floor((a+Math.PI)/TAU);
-function reset(){th=w=x=v=t=spins=0;on=auto=false;dir=0;say.textContent='We took about 3.3 seconds.';draw()}
-function start(){if(!on){on=true;t=0}if(!run&&visible){run=true;last=performance.now();requestAnimationFrame(tick)}}
-function step(dt){
-  let want=dir*VMAX;
-  if(auto){const q=th+w*.06,p=Math.atan2(Math.sin(q),Math.cos(q));want=spins>=2?0:t<.35?VMAX:-VMAX*Math.sign(p||1)}
-  if(x>=TRACK&&want>0||x<=-TRACK&&want<0)want=0;
-  const a=Math.max(-AMAX,Math.min(AMAX,(want-v)/dt));
-  v+=a*dt;x+=v*dt;
-  const f=-(G/L)*Math.sin(th)-a/L*Math.cos(th)-2*Z*WN*w;
-  if(Math.abs(w)<.002&&Math.abs(f)<FC)w=0;else w+=(f-FC*Math.sign(w))*dt;
-  const old=turn(th);th+=w*dt;t+=dt;
-  if(turn(th)!==old){spins++;
-    if(spins===1)say.textContent=auto?`First spin at ${t.toFixed(1)} seconds.`:`You spun it in ${t.toFixed(1)} seconds.${t<3.3?' That beats ours.':' We took about 3.3.'}`}
-}
-function draw(){
-  if(!W)return;const c=g2,s=W/.56,cx=W/2+x*s,py=H*.5,ry=py+H*.13,R=L*s;
-  c.clearRect(0,0,W,H);c.lineCap='round';
-  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=2;c.setLineDash([2,9]);c.beginPath();c.arc(cx,py,R*1.17,0,TAU);c.stroke();c.setLineDash([]);
-  c.fillStyle='#070c1a';c.fillRect(W/2-(TRACK+.045)*s,ry,(TRACK+.045)*2*s,H*.045);
-  c.fillStyle='#fff';for(const d of[-1,1])c.fillRect(W/2+d*(TRACK+.045)*s-7,ry-H*.02,14,H*.085);
-  c.fillStyle='#070c1a';c.beginPath();c.moveTo(cx-W*.022,py);c.lineTo(cx+W*.022,py);c.lineTo(cx+W*.045,ry+H*.06);c.lineTo(cx-W*.045,ry+H*.06);c.fill();
-  c.save();c.translate(cx,py);c.rotate(-th);
-  c.fillStyle='#8fb4e8';c.beginPath();c.moveTo(-R*.13,0);c.lineTo(R*.13,0);c.lineTo(R*.24,R*1.1);c.lineTo(-R*.24,R*1.1);c.closePath();c.fill();
-  c.fillStyle='#fff';for(const d of[-.13,0,.13]){c.beginPath();c.arc(d*R,R*1,R*.045,0,TAU);c.fill()}
-  c.restore();
-  c.fillStyle='#fff';c.beginPath();c.arc(cx,py,R*.17,0,TAU);c.fill();c.fillStyle='#070c1a';c.beginPath();c.arc(cx,py,R*.05,0,TAU);c.fill();
-}
-function tick(n){
-  if(!visible){run=false;return}
-  const d=Math.min(.05,(n-last)/1000);last=n;const k=Math.max(1,Math.ceil(d/.001));for(let i=0;i<k;i++)step(d/k);
-  draw();
-  if(!dir&&!auto&&!w&&!v){run=false;return}
-  requestAnimationFrame(tick)
-}
-function push(d){if(auto)reset();dir=d;if(d)start()}
-document.querySelectorAll('.hold').forEach(b=>{const d=+b.dataset.d;
-  b.addEventListener('pointerdown',e=>{b.setPointerCapture(e.pointerId);push(d)});
-  for(const k of['pointerup','pointercancel','lostpointercapture'])b.addEventListener(k,()=>{if(dir===d)dir=0});
-  b.addEventListener('contextmenu',e=>e.preventDefault());
-  b.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();push(d)}});
-  b.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')dir=0});
-  b.addEventListener('blur',()=>dir=0);
-});
-const key={ArrowLeft:-1,ArrowRight:1};
-addEventListener('keydown',e=>{if(!visible||!key[e.key]||e.altKey||e.ctrlKey||e.metaKey)return;e.preventDefault();if(!e.repeat)push(key[e.key])});
-addEventListener('keyup',e=>{if(key[e.key]===dir)dir=0});
-addEventListener('blur',()=>dir=0);
-document.getElementById('auto').addEventListener('click',()=>{reset();auto=true;say.textContent='The cart changes direction each time the pendulum does.';start()});
-document.getElementById('reset').addEventListener('click',reset);
-new ResizeObserver(()=>{const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;g2.setTransform(r,0,0,r,0,0);draw()}).observe(cv);
-new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(!visible)dir=0;else if(on)start()},{threshold:.25}).observe(cv);
-reset();
-}
-</script>
 </body>
 </html>
