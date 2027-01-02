@@ -1,4 +1,4 @@
-### Charles McEwen - Engineering Portfolio
+### Charlie McEwen - Engineering Portfolio
 
 [View the live site: cmcewen20.github.io](https://cmcewen20.github.io/)
 
