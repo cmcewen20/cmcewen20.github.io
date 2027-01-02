@@ -132,3 +132,19 @@ body{color:#fff;background:#16223f linear-gradient(rgba(255,255,255,.05) 1px,tra
 .home #me,.home #about{background:#edf1f6}
 .home #about{border:0;max-width:none;width:auto;padding-inline:max(var(--pad),calc(50vw - 560px))}
 .home footer{background:#16223f}
+
+/* compact project pages */
+.page h1{font-size:clamp(34px,3.6vw,48px)}.page h2{font-size:24px;margin-top:44px}.page p{font-size:17px}.page .who{font-size:16px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,4.5vw,64px);align-items:center;margin-top:clamp(36px,4vw,56px)}
+.split.wide{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.split.top{align-items:start}
+.page .who+.split{margin-top:24px}.split h2{margin-top:0}.split p+p{margin-top:12px}.split h2+p{margin-top:10px}
+.split>img{width:100%}.split>.tall{width:auto;max-height:480px;justify-self:center}
+.split .clip{margin-top:20px}.split .clip button{right:10px;bottom:10px;padding:9px 13px;font-size:14px}.split .key{margin-top:16px;font-size:15px}
+.page .three{margin-top:20px;align-items:end}.page .three figcaption{font-size:16px;line-height:1.45;min-height:4.4em}
+.page #play{padding:clamp(24px,3vw,40px);margin-top:clamp(40px,4vw,56px)}.page #play h3{font-size:22px}.page #play p{font-size:16px}
+.page .three{margin-top:36px}.page h3{font-size:20px;color:#2f5490}.page h3+p{margin-top:8px}.page .rule{border-top:1px solid #c6cfdc;padding-top:clamp(36px,4vw,56px)}
+.home #projects{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* landing name */
+@media(min-width:821px){.open .hi{padding-left:calc(var(--pad) + 4.5vw)}.open h1{font-size:clamp(52px,6.9vw,118px)}}
+@media(max-width:700px){.home #projects{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.light nav a[href="#contact"],.light nav .icon{display:none}.split,.split.wide{grid-template-columns:minmax(0,1fr)}.split.wide>img,.split>div:has(>.ch:last-child):first-child{order:2}.page .three figcaption{min-height:0}.split .ch{font-size:13px}}
