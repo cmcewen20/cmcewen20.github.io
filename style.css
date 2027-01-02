@@ -129,6 +129,6 @@ body{color:#fff;background:#16223f linear-gradient(rgba(255,255,255,.05) 1px,tra
 .home #main,.home #about{--soft:#4d5a73;--mist:#edf1f6;color:#16223f}
 .home #main{background:#fff}.home #main h2,.home #about h3{color:#2f5490}
 .home #projects{padding-top:clamp(52px,6vw,88px)}
-.home #main section+section{background:#edf1f6}
-.home #about{background:#fff;border:0;max-width:none;width:auto;padding-inline:max(var(--pad),calc(50vw - 560px))}
+.home #me,.home #about{background:#edf1f6}
+.home #about{border:0;max-width:none;width:auto;padding-inline:max(var(--pad),calc(50vw - 560px))}
 .home footer{background:#16223f}
